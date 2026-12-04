@@ -1,0 +1,6 @@
+# fichiers de travail, non publiés
+_check.html
+logos/
+deploy/*.tar.gz
+.claude/
+.DS_Store
