@@ -28,7 +28,22 @@ python3 -m http.server 4173
 
 Puis ouvrir http://localhost:4173
 
-## Déploiement sur un serveur dédié
+## En ligne
 
-Le dossier `deploy/` (non publié ici) contient `deployer.sh` et
-`install-serveur.sh` pour installer le site derrière nginx sur un VPS.
+| Adresse | Hébergement |
+|---|---|
+| https://luxury.169-58-177-255.nip.io/ | VPS 169.58.177.255, nginx + Let's Encrypt |
+| https://aimadbouzid.github.io/luxury-immo/ | GitHub Pages (miroir) |
+
+## Mettre à jour le VPS
+
+```bash
+bash deploy/deployer.sh
+```
+
+Le script remplace uniquement les 4 fichiers du site dans
+`/var/www/luxury-immo` puis vérifie que la page répond. Il ne touche
+ni à nginx ni aux autres sites du serveur.
+
+La configuration nginx en place est conservée dans
+`deploy/nginx-luxury-immo.conf` à titre de référence.
